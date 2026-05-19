@@ -1,0 +1,5 @@
+Giải thích các câu lệnh:
+git init: Khởi tạo repo local
+git add <file_name>: Thêm file với tên file cụ thể
+git add .: Thêm tất cả file
+git commit -m"message": commit file

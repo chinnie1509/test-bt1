@@ -1,0 +1,7 @@
+Liệt kê các file theo từng vùng sau khi thao tác:
+a. Tạo 3 file: file 1, file2, file3 : working directory
+b. Chạy lệnh: git init: working directory
+c. Chạy lệnh git commit -m"init project": working directory
+d. Chạy lệnh: git add file1: working directory
+e. Chạy lệnh: git commit -m"add file1": working directory
+f. Chạy lệnh: git commit -m"add file": working directory
